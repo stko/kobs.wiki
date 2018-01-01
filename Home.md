@@ -7,14 +7,14 @@ Sorry, as Admidio & KLOBS are mainly used in germany, the docu is also in german
 KLOBS steht für den "Kartenleser ohne besonderen Schwierigkeitsgrad". Damit ist die Möglichkeit gemeint, schnell und komfortabel beim Sporttraining aufnehmen zu können, wer mit dabei ist und welche Trainingseinheiten gemacht wurden.
 
 
-KLOBS ist dabei eine Ergänzung (neudeutsch Add-On) zu dem Vereinsverwaltungsprogramm [Admidio](http://admidio.de). Admidio läuft zentral auf einem [Webserver](server.md), KLOBS dagegen kommt als [Client](client.md) per Laptop "mit zum Training" und schreibt vor Ort mit. 
+KLOBS ist dabei eine Ergänzung (neudeutsch Add-On) zu dem Vereinsverwaltungsprogramm [Admidio](http://admidio.de). Admidio läuft zentral auf einem [Webserver](server), KLOBS dagegen kommt als [Client](client) per Laptop "mit zum Training" und schreibt vor Ort mit. 
 
-![Client](https://github.com/stko/kobs/raw/master/docs/images/client_list.png)
+![Client](images/client_list.png)
 
 Daraus kann dann für jeden sein persönliches Trainingsprofil erstellt werden.
 
 
-![Trainingsprofil](https://github.com/stko/kobs/raw/master/docs/images/web_myinfo.png)
+![Trainingsprofil](images/web_myinfo.png)
 
 
 
