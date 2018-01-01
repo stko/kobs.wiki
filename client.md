@@ -13,7 +13,7 @@ Beim ersten Synchonisieren wird man auch nach dem URL der Sync- Schnittstelle ge
 
 > `<mein_eigener_server>/admidio/adm_program/module/kobs/syncklobs.php`
 
-und der User, der den Sync versucht, muß in der Admidio- Mitglieder-DB die Rolle "Trainer" besitzen.
+und der User, der den Sync versucht, muß in Admidio das Recht besitzen, andere User editieren zu dürfen
 
 
 
