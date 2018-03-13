@@ -27,7 +27,7 @@ Dann können die Mitglieder als entsprechend präparierte CSV- Datei über "Benu
 
 * Man holt sich das Zip- Archiv von [https://github.com/stko/kobs/](https://github.com/stko/kobs/archive/master.zip)
 * entpackt es
-* und kopiert dann das dabei entstandene Verzeichnis  `kobs-master` als `kobs` in das vorher installierte Admidio- Verzeichnis auf dem Webserver, und zwar nach `adm_program/modules/`
+* im entpackten Archiv findet sich das Verzeichnis adm_plugins. Dies kopiert man ins root- Verzeichnis seiner Admidio- Installation auf dem Webserver. Die anderen Verzeichnisse beinhalten die Sourcen und teilweise auch die Binaries der Java Client- Programme.
 
 
 In dem kobs- Verzeichnis findet sich auch die Datei `adm_klobs_DBs.sql`. Diese SQL- Datei führt man dann auf dem Webserver z.B. mit myPHPAdmin aus, um die zusätzlich notwendigen Datenbanktabellen anzulegen.
