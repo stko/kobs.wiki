@@ -13,7 +13,7 @@ Die einzige Ausnahme wäre die
 
 ## Darstellung und Verwaltung der Trainingsinhalte ##
 
-Einer der Hauptaufgaben liegt ja darin, auszuwerten, welche Trainingsinhalte denn nun gemacht wurden. Dazu gibt es dann unter `<myserver>/admidio/adm_program/modules/kobs/myinfo.php` eine quasi fest verdrahtete Abfrage, die für jedes Mitglied aufzeigt, was alles insgesamt und seit der letzten Prüfung so trainiert wurde.
+Einer der Hauptaufgaben liegt ja darin, auszuwerten, welche Trainingsinhalte denn nun gemacht wurden. Dazu gibt es dann unter `<myserver>/adm_plugins/klobs/myinfo.php` eine quasi fest verdrahtete Abfrage, die für jedes Mitglied aufzeigt, was alles insgesamt und seit der letzten Prüfung so trainiert wurde.
 
 ![Info](images/web_myinfo.png)
 
@@ -26,4 +26,4 @@ Wenn derjenige, der diese Seite aufruft, Mitglied der Rolle "Trainer" ist, hat e
 
 ## Datenexport der Anwesenheiten ##
 
-Mitglieder der Rolle "Trainer" haben auch die Möglichkeit, alle Trainingsdaten über `<myserver>/admidio/adm_program/modules/kobs/dl_trainings.php` als CSV-Datei zu exportieren. Der Aufbau dieser Datei ist dabei so gewählt, dass man sich speziell über eine Pivot- Tabelle die gewünschten Auswertungen schnell zusammen klicken kann.
+Mitglieder der Rolle "Trainer" haben auch die Möglichkeit, alle Trainingsdaten über `<myserver>/admidio/adm_plugins/klobs/dl_trainings.php` als CSV-Datei zu exportieren. Der Aufbau dieser Datei ist dabei so gewählt, dass man sich speziell über eine Pivot- Tabelle die gewünschten Auswertungen schnell zusammenklicken kann.
