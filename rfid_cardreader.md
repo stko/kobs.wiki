@@ -22,6 +22,7 @@ Also auf jeden Fall braucht man den
 Das (fast)Fertiggerät gibts bei Conrad als [Conrad Art.Nr 191553 - 62 ](http://www1.conrad.de/scripts/wgate/zcop_b2c/~flNlc3Npb249UDkwV0dBVEU6Q19BR0FURTE3OjAwMDUuMDBlZi45NjRlNGM1YSZ+aHR0cF9jb250ZW50X2NoYXJzZXQ9aXNvLTg4NTktMSZ+U3RhdGU9NDA2MDczMTQ0====?~template=PCAT_suchergebnis&p_searchstring=191553&p_back_template=&zhmmh_area_kz=62&sp_insert_kz=62&s_haupt_kategorie=&p_page_to_display=DirektSearch&p_load_area=$ROOT&p_artikelbilder_mode=&p_sortopt=&page=&p_catalog_max_results=20#)
 
 Die Kabel verbindet man dann
+
 |  Signal (am USB-Kabel)  |  Kabelfarbe am USB |  Kabelfarbe am Receiver  |
 |:------------------------|:-------------------|:-------------------------|
 |   5V     |  Rot      |  Rot  |
