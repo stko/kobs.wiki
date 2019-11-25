@@ -1,5 +1,5 @@
 Da den meisten Anwendern die reine Anwesenheit der Teilnehmer völlig ausreicht und das Mitschleppen eines eigenen Laptops für das Java- Clientprogramm mittlerweile im Zeitalter des Smartphones nicht mehr so oportun erscheint, gibt's Kobs jetzt auch als Lite- Version in Form einer Progressive Web App, die von jedem Gerät mit modernem Browser unmittelbar bedient werden kann, ohne das man sich um irgendwelche Installationen kümmern müsste.
 
-Dazu steuert man im Browser einfach den Link [Arduino-Server-url]/adm_program/modules/kobs/pwa an und schon kann man, nachdem man einmalig seinen Usernamen und Passwort (lokal im Browser)  gespeichert hat, Ort und Zeit auswählen und Teilnehmer den Ereignissen zuordnen. Diese Einträge bleiben solange lokal im Browser gespeichert und editierbar, bis man auf den Sync- Button drückt.
+Dazu steuert man im Browser einfach den Link [Admidio-Server-url]/adm_program/modules/kobs/pwa an und schon kann man, nachdem man einmalig seinen Usernamen und Passwort (lokal im Browser)  gespeichert hat, Ort und Zeit auswählen und Teilnehmer den Ereignissen zuordnen. Diese Einträge bleiben solange lokal im Browser gespeichert und editierbar, bis man auf den Sync- Button drückt.
 
 Und das war auch schon alles..
