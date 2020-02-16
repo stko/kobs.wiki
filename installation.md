@@ -25,12 +25,11 @@ Dann können die Mitglieder als entsprechend präparierte CSV- Datei über "Benu
 ## Installation der Klobs PHP- Scripte ##
 
 
-* Man holt sich das Zip- Archiv von [https://github.com/stko/kobs/](https://github.com/stko/kobs/archive/master.zip)
+* Man holt sich das [KLOBS_Server_Setup.zip](https://github.com/stko/kobs/releases) - Archiv
 * entpackt es
-* im entpackten Archiv findet sich das Verzeichnis adm_plugins. Dies kopiert man ins root- Verzeichnis seiner Admidio- Installation auf dem Webserver. Die anderen Verzeichnisse beinhalten die Sourcen und teilweise auch die Binaries der Java Client- Programme.
+* im entpackten Archiv findet sich das Verzeichnis adm_plugins/klobs. Dies kopiert man ins root- Verzeichnis seiner Admidio- Installation auf dem Webserver. 
 
-
-In dem kobs- Verzeichnis findet sich auch die Datei `adm_klobs_DBs.sql`. Diese SQL- Datei führt man dann auf dem Webserver z.B. mit myPHPAdmin aus, um die zusätzlich notwendigen Datenbanktabellen anzulegen.
+Zum Erweitern der Datenbank benötigt man die Datei [adm_klobs_DBs.sql](https://github.com/stko/kobs/raw/master/adm_plugins/klobs/adm_klobs_DBs.sql). Diese SQL- Datei führt man dann auf dem Webserver z.B. mit myPHPAdmin aus, um die zusätzlich notwendigen Datenbanktabellen anzulegen.
 
 
 # Einstellungen in den Dateien #
@@ -38,26 +37,26 @@ In dem kobs- Verzeichnis findet sich auch die Datei `adm_klobs_DBs.sql`. Diese S
 KLOBS benötigt im Prinzip zwei Arten von Einstellungen. Zum Einen wären das die oben beschriebenen Datenfelder im Admidio- Frontend.
 
 
-Zum anderen sind noch einige Einstellungn vonnöten, die sich nur selten ändern und nur vom Adminstrator geändert würden. Sie sind darum der Einfachheit halber als Konfigurationsdateien im kobs- Verzeichnis direkt auf dem Server zu finden bzw. zu ändern.
+Zum anderen sind noch einige Einstellungn vonnöten, die sich nur selten ändern und nur vom Adminstrator geändert würden. Sie sind darum der Einfachheit halber als Konfigurationsdateien im klobs- Verzeichnis direkt auf dem Server zu finden bzw. zu ändern.
 
 
 Dies wären
 
 ## config.php ##
 
-Die [config.php](https://github.com/stko/kobs/raw/master/config.php) ist bereits im Quellcode so gut kommentiert, das sich hier keine weitere Erklärung lohnt.. ;-)
+Die [config.php](https://github.com/stko/kobs/blob/master/adm_plugins/klobs/config.php) ist bereits im Quellcode so gut kommentiert, das sich hier keine weitere Erklärung lohnt.. ;-)
 
 
 ## locations.xml ##
 
-Diese XML Datei [locations.xml](https://github.com/stko/kobs/raw/master/locations.xml) enthält die Auswahl der möglichen Orte, wo normalerweise das Training stattfindet.
+Diese XML Datei [locations.xml](https://github.com/stko/kobs/blob/master/adm_plugins/klobs/locations.xml) enthält die Auswahl der möglichen Orte, wo normalerweise das Training stattfindet.
 
 Hier ist vor allem zu beachten, das die Orte im Programmablauf selber über ihre ID identifiziert werden, d.h. man kann zwar einerseits ihren Namen immer noch später mal verbessern, nur wenn man die ID ändert, sind alt und neu dann für das Programm auch zwei verschiedene Orte.
 
 
 ## trainings.xml ##
 
-Diese XML Datei [trainings.xml](https://github.com/stko/kobs/raw/master/trainings.xml) beschreibt, welche möglichen Trainings- bzw. Trainingsunterarten es gibt.
+Diese XML Datei [trainings.xml](https://github.com/stko/kobs/blob/master/adm_plugins/klobs/trainings.xml) beschreibt, welche möglichen Trainings- bzw. Trainingsunterarten es gibt.
 
 
 Da der Typ des Trainings sich aber für unseren Sportverein auch auf die Auswertung auswirkt, gibt es bestimmte Typen, die besondere Bedeutungen haben. Dies wären
@@ -66,8 +65,8 @@ Da der Typ des Trainings sich aber für unseren Sportverein auch auf die Auswert
 Der Typ 1 ist fest vergeben und wird grundsätzlich einmal pro Trainingstag mit abgespeichert, um anzuzeigen, das der jenige an dem Trainingstag mit dabei war. Dies braucht man für die Auswertung der Hallennutzung.
 
 ### Der Prüfungs-Typ ###
-Der Prüfungs-Typ wird in der [config.php](https://github.com/stko/kobs/raw/master/config.php) unter `$trainings_type_audit` definiert. In unserem Sportverein stellt eine Prüfung einen besonderen Meilenstein dar, an dem auch die aktuellen Lehrgangs- Zähler und Trainingseinheiten in der Auswertung wieder auf Null gesetzt werden und von dort neu begonnen werden, um zu sehen, was der Teilnehmer seit seiner letzten Prüfung schon wieder an Lehrgängen und Trainingseinheiten gemacht hat, d.h. ob er schon wieder bereit für die nächste Prüfung ist.
+Der Prüfungs-Typ wird in der [config.php](https://github.com/stko/kobs/blob/master/adm_plugins/klobs/config.php) unter `$trainings_type_audit` definiert. In unserem Sportverein stellt eine Prüfung einen besonderen Meilenstein dar, an dem auch die aktuellen Lehrgangs- Zähler und Trainingseinheiten in der Auswertung wieder auf Null gesetzt werden und von dort neu begonnen werden, um zu sehen, was der Teilnehmer seit seiner letzten Prüfung schon wieder an Lehrgängen und Trainingseinheiten gemacht hat, d.h. ob er schon wieder bereit für die nächste Prüfung ist.
 
 
 ### Der Lehrgangs-Typ ###
-Der Lehrgangs-Typ wird in der [config.php](https://github.com/stko/kobs/raw/master/config.php) unter `$trainings_type_seminar` definiert. Er gibt an, welche Trainingseinheiten als Lehrgänge gezählt werden, weil bei uns eine bestimmte Anzahl von Lehrgängen Vorbedingung für die nächste Prüfung ist.
+Der Lehrgangs-Typ wird in der [config.php](https://github.com/stko/kobs/blob/master/adm_plugins/klobs/config.php) unter `$trainings_type_seminar` definiert. Er gibt an, welche Trainingseinheiten als Lehrgänge gezählt werden, weil bei uns eine bestimmte Anzahl von Lehrgängen Vorbedingung für die nächste Prüfung ist.
