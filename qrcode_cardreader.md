@@ -8,6 +8,6 @@ Das bringt im Gegensatz zum [RFID- Kartenleser](rfid_cardreader.md) zwei große 
   * Beides zusammen spart viel Geld und entlastet die Vereinsführung
 
 
-Zum Selberdrucken der Karten gibts dann einen extra Link `<myserver>/admidio/adm_plugins/klobs/docard.php`, den ein Mitglied bloß ansurfen braucht und unmittelbar seine persönliche Mitgliedskarte als PFD- Download übertragen bekommt.
+Zum Selberdrucken der Karten gibts dann einen extra Link `<myserver>/admidio/adm_plugins/klobs/docard.php`, den ein Mitglied bloß ansurfen braucht und unmittelbar seine persönliche Mitgliedskarte als PDF- Download übertragen bekommt.
 
 Er braucht nur noch ausdrucken und ausschneiden :-)
