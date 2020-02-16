@@ -1,17 +1,12 @@
 # Installation & Update #
 
-
-Dieser Text ist leider nicht mehr aktuell - bis ich zum Aktuallisieren komme, versucht bitte die Anweisungen auf das neue Repository auf Github umzumünzen..
-
-
 Zum Update vorab: Wenn Klobs bereits auf einem Rechner installiert ist, d.h. es sind die notwendigen Einträge vorhanden, die Klobs im jeweiligen Desktop-Menü erscheinen lassen, ist es einfach, hier ein Update zu machen, weil nur die Programmdateien selber ausgetauscht werden müssen.
 
 ## Download ##
 
-Zuerst einmal geht man auf die Klobs- Downloadseite http://code.google.com/p/kobs/downloads/list
+Zuerst einmal geht man auf die Klobs- Downloadseite https://github.com/stko/kobs/releases
 
 
-![images/install_download.png](images/install_download.png)
 
 und lädt das aktuellste Programmarchiv zum Beispiel auf den Desktop.
 
